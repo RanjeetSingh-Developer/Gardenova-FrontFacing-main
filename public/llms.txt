@@ -45,7 +45,7 @@ Improve curb appeal with AI-powered front yard landscaping.
 
 
 ### Plant Identifier
-https://gardenova.ai/plant-identifier
+https://gardenova.ai/
 
 
 Identify plants from a photo using AI and receive detailed plant information.
@@ -70,7 +70,7 @@ Compare available subscription plans, AI credits, premium features, and choose t
 ## Blog
 
 
-https://gardenova.ai/blog/
+https://gardenova.ai/blog
 
 
 Gardenova publishes educational resources covering:
@@ -146,7 +146,7 @@ https://gardenova.ai/pricing
 
 
 Blog
-https://gardenova.ai/blog/
+https://gardenova.ai/blog
 
 
 Contact
