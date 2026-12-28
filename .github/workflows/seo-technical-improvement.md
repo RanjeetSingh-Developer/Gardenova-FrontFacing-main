@@ -15,6 +15,9 @@ imports:
   - shared/seo-implementation-runtime.md
 safe-outputs:
   threat-detection: false
+  report-incomplete: false
+  report-missing-tool: false
+  report-missing-data: false
   create-pull-request:
     title-prefix: "[SEO Technical] "
     draft: true
@@ -52,6 +55,7 @@ safe-outputs:
       - "**/pages/**"
       - "**/Areas/**"
       - "**/areas/**"
+      - "index.html"
       - "**/*.html"
       - "**/*.cshtml"
       - "**/*.cshtml.cs"
@@ -100,6 +104,7 @@ safe-outputs:
       - "**/pages/**"
       - "**/Areas/**"
       - "**/areas/**"
+      - "index.html"
       - "**/*.html"
       - "**/*.cshtml"
       - "**/*.cshtml.cs"
@@ -132,5 +137,3 @@ If an open `[SEO Technical]` pull request already exists, check out that pull re
 branch, commit the new verified changes, and push with `push-to-pull-request-branch` when
 the safe-output target allows it. Otherwise open one draft pull request. Never merge.
 Never deploy.
-
-If verification still fails after 2 retries, `report_incomplete`.

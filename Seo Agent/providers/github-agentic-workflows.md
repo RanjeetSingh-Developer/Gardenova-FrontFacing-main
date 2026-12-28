@@ -39,10 +39,13 @@ Start at `Seo Agent/AGENTS.md`. Then follow `core/framework-rules.md` and
 
 ## Setup gate for unattended runs
 Interactive setup may wait for owner answers. GitHub Agentic Workflows cannot.
-When discovery files already exist, continue source-first work, record unconfirmed
-owner decisions as unknown, and do not call `report_incomplete` only because those
-decisions are pending. Never invent a production domain, metrics, competitors, or
-claims that source does not support.
+Continue source-first work and record unconfirmed owner decisions as unknown. Never
+invent a production domain, metrics, competitors, or claims that source does not support.
+
+## Completion
+`report-incomplete` is disabled on these workflows. Every run finishes with a pull
+request, an issue, or `noop`, following the completion contract in
+`.github/workflows/shared/seo-agent-runtime.md`.
 
 ## Runtime limits
 - One agent job per workflow. Run specialized agents sequentially inside that job by

@@ -63,7 +63,8 @@ that capability directly.
 ## Handling missing pieces
 
 - Required input artifact missing: run the upstream agent named in `depends_on`, or ask
-  the user for the input. Never fabricate it.
+  the user for the input. Never fabricate it. Unattended runs derive the input from
+  repository source or skip that agent and record the gap.
 - Required capability unavailable: use the fallback in `integrations/capabilities.md`.
-  If there is no fallback, stop and tell the user what is missing.
+  If there is no fallback, continue with repository source and record what is missing.
 - Skill or standard file missing: report it as a framework error. Do not improvise its content.

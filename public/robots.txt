@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Block private routes
+Disallow: /api/
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /login/
+Disallow: /account/
+Disallow: /auth/
+
+# Sitemap
+Sitemap: https://gardenova.ai/sitemap.xml

@@ -10,8 +10,7 @@ has a real URL.
 ## Approval
 Starting this workflow, including a Monday schedule, approves implementation of the safe
 items in the plan produced during the same run. Human approval happens on the pull request.
-Do not wait for a second approval. Do not call `report_incomplete` only because the current
-branch is the configured base branch.
+Do not wait for a second approval. Starting on the configured base branch is expected.
 
 ## Git delivery
 - Edit files in the checked-out workspace.
@@ -27,10 +26,8 @@ branch is the configured base branch.
 ## Order
 1. Load `AGENTS.md` and pass the setup gate. If `{site}` still has setup markers, run
    `workflows/website-setup.md` first and fill every field that repository evidence can
-   support. If the only remaining gaps are unconfirmed owner decisions, record those
-   gaps, continue source-first implementation, and do not call `report_incomplete`
-   solely because owner confirmation is pending. Refresh discovery when the fingerprint
-   is stale.
+   support. Record remaining unconfirmed owner decisions and continue source-first
+   implementation. Refresh discovery when the fingerprint is stale.
 2. Record framework, routing, pages, components, content sources, metadata, sitemap,
    robots, structured data, and validation commands from source. For ASP.NET Core MVC,
    include controllers, Razor views, shared layouts, and `wwwroot`.
@@ -52,20 +49,19 @@ branch is the configured base branch.
 8. Leave high-risk work unimplemented and list it in the pull request: invented claims,
    deleted pages, off-limits areas, paid services, or a new application architecture.
 9. Verify with code, SEO, build/test, and conflict agents. Run only commands from
-   `{site}/validation-commands.md`. If a check fails, return it to the implementation
-   agent and retry at most 2 times.
-10. If required checks still fail, do not open a pull request that claims success.
-    `report_incomplete` with the failing command and observed error.
-11. If verification passes and source files changed, open one pull request. The body
-    must include implemented changes, research findings or the research limitation,
-    validation results, and remaining recommendations.
+   `{site}/validation-commands.md`. Failures that already exist on the base branch are
+   pre-existing and do not block delivery. If this run caused a failure, return it to
+   the implementation agent and retry at most 2 times.
+10. If a failure caused by this run remains, revert the change that caused it and keep
+    the remaining verified changes. If no verified source change remains, publish the
+    findings and the observed error as a report instead of a pull request.
+11. If verified source changes remain, open one pull request. The body must include
+    implemented changes, research findings or the research limitation, validation
+    results, and remaining recommendations.
 12. If analysis finds nothing safe to change, `noop`. Do not open a recommendations-only
     pull request.
 
-## Stop conditions
-- Required discovery files are missing and cannot be created from repository evidence.
-- Required source inventory cannot be produced.
-- Verification still fails after 2 correction cycles.
-
-Pending owner confirmation of domain, audience, competitors, or claim permissions is
-not a stop condition for this unattended workflow.
+## Delivery
+Every run ends with a pull request, a report, or `noop`. Missing owner decisions,
+unavailable research tools, and pre-existing validation failures are recorded in that
+output and do not stop the run.

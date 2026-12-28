@@ -15,6 +15,9 @@ imports:
   - shared/seo-implementation-runtime.md
 safe-outputs:
   threat-detection: false
+  report-incomplete: false
+  report-missing-tool: false
+  report-missing-data: false
   create-pull-request:
     title-prefix: "[SEO Blog] "
     draft: true
@@ -52,6 +55,7 @@ safe-outputs:
       - "**/pages/**"
       - "**/Areas/**"
       - "**/areas/**"
+      - "index.html"
       - "**/*.html"
       - "**/*.cshtml"
       - "**/*.cshtml.cs"
@@ -100,6 +104,7 @@ safe-outputs:
       - "**/pages/**"
       - "**/Areas/**"
       - "**/areas/**"
+      - "index.html"
       - "**/*.html"
       - "**/*.cshtml"
       - "**/*.cshtml.cs"
@@ -125,11 +130,12 @@ or push directly to the default branch. Starting this workflow approves implemen
 the safe blog items in the plan written during this run.
 
 Run `blog-seo-agent` first. If the inventory shows no blog architecture, do not invent
-one. Create an issue describing the gap and `noop` unless the plan from this run
+one. Create an issue describing the gap unless the plan from this run
 explicitly adds blog structure that the existing stack can support without a new
 application architecture.
 
+If blog posts come from an external API or CMS, improve the blog templates in source and
+include any new article drafts in the pull request body.
+
 If blog work is in scope, follow the implementation and verification workflow, then
 open or update a draft pull request. Never merge. Never deploy.
-
-If verification still fails after 2 retries, `report_incomplete`.

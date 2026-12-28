@@ -3,15 +3,14 @@
 One folder per website. Everything company-specific lives here; nothing in `agents/`,
 `skills/`, `standards/`, `workflows/`, or `core/` names a specific company.
 
-default_site: nourhan-portfolio
+default_site: gardenova
 
 When `default_site` is `none` and the request does not name a site, ask which site to use.
+Unattended runs derive a site id from the repository and create it from `templates/site/`.
 
 | Site id | Domain | Status | Notes |
 |---|---|---|---|
-| trackly | trackly.io | demo | Fictional B2B SaaS company used to demonstrate the pipeline. Not a real client. |
-| digisoftsolution | digisoftsolution.com | setup-incomplete | Public-source profile prepared, operational details await confirmation. |
-| nourhan-portfolio | not-yet-deployed | setup-incomplete | Repository discovery is saved. Source-first automation may proceed. Production origin, audience ranking, competitors, and extra claim permissions remain unconfirmed. |
+| gardenova | gardenova.ai | active | React and Vite marketing site. Configuration is taken from repository source. Competitors and analytics are not connected. |
 
 Status values: `active` (real site, setup complete), `setup-incomplete`, `demo` (fictional data).
 

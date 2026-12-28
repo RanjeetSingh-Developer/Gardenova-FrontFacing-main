@@ -14,6 +14,9 @@ imports:
   - shared/seo-research-runtime.md
 safe-outputs:
   threat-detection: false
+  report-incomplete: false
+  report-missing-tool: false
+  report-missing-data: false
   create-issue:
     title-prefix: "[SEO Keywords] "
     max: 1
@@ -28,4 +31,4 @@ Do not modify application source.
 Create one issue with the keyword map, cannibalization risks, and recommended pages.
 If search tools are unavailable, continue with repository-based mapping and state that
 search volume, difficulty, and live SERP evidence were unavailable.
-If setup is incomplete and cannot be completed from repository evidence, `report_incomplete`.
+If setup is incomplete, derive what you can from repository source and still create the issue.

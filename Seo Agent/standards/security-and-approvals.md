@@ -27,7 +27,8 @@ fingerprint changed.
 
 content-evaluator is the content quality gate. Code, SEO, build/test, and conflict
 verification agents are required before a pull request claims success. A failed required
-check blocks the pull request until it is fixed or a human accepts the remaining issue.
+check caused by this run blocks that change until it is fixed or reverted. Failures that
+already exist on the base branch are reported and do not block the pull request.
 
 Git rules:
 - Local interactive runs work on the current checked-out branch.

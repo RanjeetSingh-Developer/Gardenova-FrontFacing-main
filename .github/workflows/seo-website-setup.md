@@ -16,6 +16,9 @@ checkout:
   fetch-depth: 0
 safe-outputs:
   threat-detection: false
+  report-incomplete: false
+  report-missing-tool: false
+  report-missing-data: false
   create-pull-request:
     title-prefix: "[SEO Setup] "
     draft: true
@@ -44,7 +47,7 @@ The current branch may be the default branch. Write or refresh `Seo Agent/sites/
 in the workspace.
 
 If the workspace is on the default branch:
-1. Create a local branch, for example `git checkout -b seo/setup-nourhan-portfolio`.
+1. Create a local branch, for example `git checkout -b seo/setup-gardenova`.
 2. Commit only `Seo Agent/sites/**`.
 3. Call `create-pull-request` once, with `branch` set to the current local branch.
 

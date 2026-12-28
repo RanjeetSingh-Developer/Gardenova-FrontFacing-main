@@ -17,7 +17,7 @@ outputs: ["{work}/verifications/"]
 success_criteria:
   - Current branch, base branch, and diff scope are recorded.
   - The agent does not commit or push to the base branch.
-  - Unresolved conflicts stop the run for human intervention.
+  - Unresolved conflicts are reported for human intervention.
 ---
 
 # Conflict Detection and Resolution Agent
@@ -33,4 +33,4 @@ success_criteria:
 5. Check for unrelated uncommitted files and overlapping open pull requests.
 6. After implementation, confirm the diff contains only intended files.
 7. Never force-push, never discard user changes, never merge.
-8. If a conflict cannot be resolved safely, stop and report it.
+8. If a conflict cannot be resolved safely, leave out the conflicting change and report it.

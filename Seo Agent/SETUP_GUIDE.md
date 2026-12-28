@@ -260,11 +260,13 @@ accept the source changes.
 
 ## What success looks like
 
-- The agent job finishes without `report_incomplete`.
+- The agent job finishes with a pull request, an issue, or `noop`. `report-incomplete` is
+  disabled on every SEO workflow.
 - `Seo Agent/sites/<site-id>/work/` contains research or a recorded research limitation,
   analysis, the implementation plan, the change log, and verification results.
 - Application source contains the implemented SEO changes.
-- Validation commands were run and passed, or the workflow failed instead of claiming success.
+- Validation commands were run. Pre-existing failures are reported, and changes that
+  introduce new failures are fixed or reverted before delivery.
 - One draft `[SEO Weekly]` pull request exists against the branch that was run.
 
 ## Limitations

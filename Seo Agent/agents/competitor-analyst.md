@@ -37,6 +37,10 @@ Analyze why competitors rank and how to outperform them.
 
 ## How to work
 
+If web search is unavailable, skip steps 1 to 3. Build the brief from repository source
+and `{site}/seo-strategy.md`, state that live competitor research was unavailable, and
+do not describe competitors.
+
 ### Step 1: Search the SERP
 Search for the target query. Collect top 5-7 organic results with titles, URLs, angles.
 

@@ -22,5 +22,6 @@ success_criteria:
 # Build and Test Verification Agent
 
 Read `{site}/validation-commands.md`. Run install, then build, then test and lint when
-those commands are not `none`. Do not assume npm or any one framework. Save the verdict
-to `{work}/verifications/`.
+those commands are not `none`. Do not assume npm or any one framework. Compare any failure
+with the unchanged base branch and mark failures that already existed as pre-existing.
+Save the verdict to `{work}/verifications/`.

@@ -28,8 +28,9 @@ Path variables used across the framework:
    GitHub Agentic Workflows exception: unattended runs cannot interview the owner.
    If repository discovery files already exist, record remaining owner-only gaps as
    unknown, continue source-first analysis and implementation, and do not invent a
-   domain, audience ranking, competitors, metrics, or extra claims. Stop only when
-   required discovery files are missing and cannot be created from repository evidence.
+   domain, audience ranking, competitors, metrics, or extra claims. If discovery files
+   are missing, stale, or describe a different repository, create or refresh them from
+   repository source and continue.
 
 4. Only proceed once every config file for the active site is clean, or the GitHub
    Agentic Workflows exception above applies.

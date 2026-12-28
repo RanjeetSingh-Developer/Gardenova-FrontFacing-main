@@ -122,6 +122,9 @@ jobs:
             if (changed) fs.writeFileSync(eventPath, JSON.stringify(event));
 safe-outputs:
   threat-detection: false
+  report-incomplete: false
+  report-missing-tool: false
+  report-missing-data: false
   create-pull-request:
     title-prefix: "[SEO Weekly] "
     draft: true
@@ -160,6 +163,7 @@ safe-outputs:
       - "**/pages/**"
       - "**/Areas/**"
       - "**/areas/**"
+      - "index.html"
       - "**/*.html"
       - "**/*.cshtml"
       - "**/*.cshtml.cs"
@@ -201,12 +205,9 @@ Required behavior:
 - The checked-out branch may be the default branch. If it is, create a local feature branch, commit the allowed files, and open the draft pull request from that branch. Never commit or push directly to the default branch.
 - Implement meaningful SEO improvements in source, including metadata, landing pages, content, and technical SEO when the evidence supports them.
 - Do not invent a live canonical URL, production domain, client metrics, or missing image assets.
-- Run the discovered install, build, test, and lint commands. If a check fails, fix the issue caused by this run and retry at most 2 times.
-- Never claim a validation passed unless the command was actually run and succeeded.
-- After verification passes, open one draft pull request. The body must list implemented changes, research findings or the research limitation, validation results, and remaining recommendations.
+- Validate with the validation contract above. Keep each run to a focused set of changes.
+- After verification, open one draft pull request. The body must list implemented changes, research findings or the research limitation, validation results, and remaining recommendations.
 - Never merge. Never deploy.
 
 If an open `[SEO Weekly]` pull request already exists, the run is skipped before the agent starts.
-If required discovery files are missing and cannot be created from repository evidence, or verification still fails after retries, `report_incomplete`.
-Pending owner confirmation of domain, audience, competitors, or claim permissions is not a blocker. Record those gaps and continue source-first implementation.
-If there is no safe source change to make, `noop`.
+Finish with the completion contract above.

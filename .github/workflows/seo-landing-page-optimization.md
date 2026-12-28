@@ -15,6 +15,9 @@ imports:
   - shared/seo-implementation-runtime.md
 safe-outputs:
   threat-detection: false
+  report-incomplete: false
+  report-missing-tool: false
+  report-missing-data: false
   create-pull-request:
     title-prefix: "[SEO Landing] "
     draft: true
@@ -52,6 +55,7 @@ safe-outputs:
       - "**/pages/**"
       - "**/Areas/**"
       - "**/areas/**"
+      - "index.html"
       - "**/*.html"
       - "**/*.cshtml"
       - "**/*.cshtml.cs"
@@ -100,6 +104,7 @@ safe-outputs:
       - "**/pages/**"
       - "**/Areas/**"
       - "**/areas/**"
+      - "index.html"
       - "**/*.html"
       - "**/*.cshtml"
       - "**/*.cshtml.cs"
@@ -133,5 +138,3 @@ the safe landing-page items in the plan written during this run.
 
 The pull request body must list changed files, SEO improvements, keywords, verification
 results, and remaining issues. Never merge. Never deploy.
-
-If verification still fails after retries, `report_incomplete`.

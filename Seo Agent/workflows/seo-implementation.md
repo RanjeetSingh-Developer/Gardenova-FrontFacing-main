@@ -27,8 +27,10 @@ the checked-out base branch.
 7. Open or update one pull request into the checked-out base branch
 
 ## Failure handling
-Return failed checks to the relevant implementation agent. Retry at most 2 times.
-If checks still fail, do not claim success. Report the remaining issues.
+Failures that already exist on the base branch are pre-existing and do not block delivery.
+Return failures caused by this run to the relevant implementation agent. Retry at most 2
+times. If a failure remains, revert the change that caused it and deliver the remaining
+verified changes. If none remain, report the findings and the observed error.
 
 ## Delivery rules
 - Humans review and merge.

@@ -15,6 +15,9 @@ imports:
   - shared/seo-implementation-runtime.md
 safe-outputs:
   threat-detection: false
+  report-incomplete: false
+  report-missing-tool: false
+  report-missing-data: false
   create-pull-request:
     title-prefix: "[SEO Implement] "
     draft: true
@@ -52,6 +55,7 @@ safe-outputs:
       - "**/pages/**"
       - "**/Areas/**"
       - "**/areas/**"
+      - "index.html"
       - "**/*.html"
       - "**/*.cshtml"
       - "**/*.cshtml.cs"
@@ -100,6 +104,7 @@ safe-outputs:
       - "**/pages/**"
       - "**/Areas/**"
       - "**/areas/**"
+      - "index.html"
       - "**/*.html"
       - "**/*.cshtml"
       - "**/*.cshtml.cs"
@@ -129,5 +134,3 @@ branch. Never commit or push directly to the default branch.
 
 Open or update one draft pull request only after required verification passes.
 Never merge. Never deploy.
-
-If verification still fails after 2 retries, `report_incomplete`.

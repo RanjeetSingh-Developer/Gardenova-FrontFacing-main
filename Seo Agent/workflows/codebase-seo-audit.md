@@ -15,5 +15,5 @@ Source-first audit of the active site. This workflow recommends. It does not imp
 5. Save artifacts under `{work}`. Do not edit application source.
 
 ## Stop conditions
-- Setup gate fails.
-- Required source inventory cannot be produced.
+- Setup gate fails in an interactive run.
+- Required source inventory cannot be produced. Unattended runs report what was found.

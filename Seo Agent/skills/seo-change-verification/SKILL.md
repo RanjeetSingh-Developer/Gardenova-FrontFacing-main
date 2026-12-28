@@ -17,7 +17,8 @@ duplicate metadata match the plan and `standards/`.
 
 ## Build and test
 Run only commands from `{site}/validation-commands.md`. If a command is `none`, record
-that it is not configured. Never invent a pass.
+that it is not configured. Never invent a pass. Compare failures with the base branch;
+pre-existing failures are recorded but do not fail this run.
 
 ## Git
 Confirm current branch, base branch, dirty unrelated files, open pull requests, and
@@ -25,4 +26,4 @@ whether the diff contains only intended files.
 
 ## Verdict
 `pass`, `fail`, or `blocked`. A fail returns to the implementation agent. After 2 failed
-correction cycles, stop and report.
+correction cycles, revert the failing change and report it.

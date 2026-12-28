@@ -9,8 +9,27 @@ A capability is available only if its tool is toggled `on` for the site AND actu
 connected in the current runtime. Never claim a tool is available because a toggle says `on`.
 
 ## Capability catalog
-Use Web search for now 
-<!-- 
+Repository source is the primary evidence. External SEO connectors are disabled for now.
+
+| Capability id | What it provides | Tools | Fallback when unavailable |
+|---|---|---|---|
+| `file-read` | Read framework, site config, and `{work}` artifacts | Workspace filesystem | Use the request text |
+| `file-write` | Save artifacts to `{work}` | Workspace filesystem | Include the artifact in the final output |
+| `repo-read` | Read website source, routes, metadata, and build files | Workspace filesystem | Use saved `{site}` discovery files |
+| `repo-write` | Edit planned website source files | Workspace filesystem | Publish the planned changes as recommendations |
+| `git-ops` | Inspect branch, status, diff, and open pull requests | Git CLI / GitHub read tools | Continue with the git information that is available and record the gap |
+| `build-test` | Run install, build, test, and lint commands | Project package manager and scripts | Record which commands could not run. Do not invent results |
+| `web-search` | Live SERP results and general research | Built-in search of the runtime | Use repository source and `{site}/seo-strategy.md`. State that live search was unavailable |
+| `web-fetch` | Read a public URL | Built-in fetch of the runtime | Use repository source. State that live pages were unavailable |
+| `search-performance` | Clicks, impressions, CTR, position | Google Search Console | Use repository source and omit metrics |
+| `web-analytics` | Sessions, engagement, conversions | GA4 | Use repository source and omit metrics |
+| `keyword-serp-data` | Search volume, difficulty, SERP data | DataForSEO | Map keywords from source and omit metrics |
+| `page-scraping` | Full-page extraction | Firecrawl, Apify | Use repository source |
+| `ad-library-data` | Competitor ads | Apify | Record that ad data is unavailable |
+| `project-tracking` | Push backlog records to a tracker | `tracking_tool` in `tracking-setup.md` | `local-files-only`: records stay in `{work}/project-plans/` |
+
+<!-- Disabled external integration catalog:
+
 | Capability id | What it provides | Tools (toggle key) | Fallback when unavailable |
 |---|---|---|---|
 | `web-search` | Live SERP results and general research | Built-in search of the runtime | None. Tell the user search is unavailable. |
