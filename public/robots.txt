@@ -1,11 +1,11 @@
 User-agent: *
 Allow: /
 
-# Block private routes
+# Keep admin UI routes crawlable so crawlers can read their noindex metadata.
+# These crawl rules are not access controls.
 Disallow: /api/
 Disallow: /admin/
 Disallow: /dashboard/
-Disallow: /login/
 Disallow: /account/
 Disallow: /auth/
 

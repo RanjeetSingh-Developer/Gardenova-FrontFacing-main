@@ -43,9 +43,11 @@ discovery files should be refreshed. It never blocks a run.
 | package.json | 6bd442648c0835e2f99bb92f70883f8c2289845c |
 | package-lock.json | ae450a42ca8c17ba816df642f0bde168dc15f203 |
 | vite.config.js | 12c2be670b8ea8d5c4232d7fcdf99d807364c655 |
-| index.html | c0e2e5f73f6152f43cc740a3c72e60a314dbed46 |
-| src/App.jsx | d3f4d13811b676b3f013dd9c625b7028588c7dac |
+| index.html | 8c15abbe9c243cb4c13c9ecd1f3febf388b0ad08 |
+| src/App.jsx | a8633651ac104808e8bbf94baa5b0cbe9f2bbc95 |
 | src/main.jsx | 1017e4a2c3071d613aaa46e67e8ba82897c00b77 |
 | src/components/PageSeo.jsx | d9786082e67a5ec4ae68867cb139424818a17201 |
-| public/robots.txt | da56d8d31f382b21d6771c05094fdf42264ff11c |
-| public/llms.txt | eedf0a75f6a9c7ef9903921acd32506823dea61d |
+| public/robots.txt | 4d6e18bcbbae2a237683b5789fd805e0fb31da42 |
+| public/llms.txt | 250530cab9f4612ca71d36e2a5b1e0f7b8fd1d39 |
+| public/sitemap.xml | 04831f7ca27ba676258e74c195fde8f278163be2 |
+| src/pages/NotFound.jsx | 867a07139c88d84a523d824d2e3c4c6933df4d3b |

@@ -1,4 +1,5 @@
-import { Routes, Route, Navigate } from "react-router-dom";
+import { Routes, Route, Navigate, matchRoutes, useLocation } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 import ScrollToTop from "./components/ScrollToTop";
 import Home from "./pages/Home";
 import Pricing from "./pages/Pricing";
@@ -16,8 +17,18 @@ import BlogList from "./pages/BlogList";
 import NotFound from "./pages/NotFound";
 
 export default function App() {
+  const location = useLocation();
+  const isPrivateRoute = Boolean(matchRoutes([
+    { path: "/login/*" },
+    { path: "/blog-list/*" },
+    { path: "/blog-editor/*" },
+  ], location));
+
   return (
     <>
+      <Helmet>
+        <meta name="robots" content={isPrivateRoute ? "noindex, follow" : "index, follow"} />
+      </Helmet>
       <ScrollToTop />
       <Routes>
         <Route path="/login" element={<Login />} />
