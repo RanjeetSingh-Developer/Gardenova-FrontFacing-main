@@ -36,3 +36,14 @@ and download calls to action at the bottom.
 - Do not change prices, plan contents, API calls, authentication, analytics tags, or
   `app-ads.txt`.
 - Do not delete pages or replace the client-rendered React architecture.
+
+## Strategy confirmation
+
+<!-- SETUP_INCOMPLETE -->
+
+The numbered topic list, audience, goals, and balanced funnel above are working defaults
+inferred from source. Their ordering is not validated demand or an owner-approved
+priority. Confirm primary conversion events, topic and audience priorities, geography,
+and any numeric targets before treating them as an approved strategy. Keep the existing
+off-limits restrictions for subsequent work; this setup run changes no application
+source. No new pages are approved by the initial keyword map.

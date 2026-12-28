@@ -10,7 +10,7 @@ Unattended runs derive a site id from the repository and create it from `templat
 
 | Site id | Domain | Status | Notes |
 |---|---|---|---|
-| gardenova | gardenova.ai | active | React and Vite marketing site. Configuration is taken from repository source. Competitors and analytics are not connected. |
+| gardenova | gardenova.ai | setup-incomplete | React and Vite marketing site. Source discovery is current; owner confirmation of domain, audience, strategy, voice, and claims is pending. Competitors and analytics are not connected. |
 
 Status values: `active` (real site, setup complete), `setup-incomplete`, `demo` (fictional data).
 
