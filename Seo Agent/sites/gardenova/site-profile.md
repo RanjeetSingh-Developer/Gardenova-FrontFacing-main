@@ -18,3 +18,26 @@ design app. Product statements in source are the site's own claims.
 1. Use `https://gardenova.ai` for canonicals, sitemaps, Open Graph URLs, and structured data.
 2. Stay within product capabilities already described in source.
 3. Do not invent download counts, ratings, user numbers, awards, or pricing.
+
+## Setup status and owner confirmation
+
+<!-- SETUP_INCOMPLETE -->
+
+setup_status: needs-owner-confirmation
+last_setup_review: 2026-12-28
+
+The configuration above comes from repository source, not an owner interview. The
+canonical origin is a source-declared working default; domain ownership and the
+production deployment were not verified. English-language copy does not establish a
+priority country or customer segment.
+
+| Pending decision | Evidence currently available | Owner input needed |
+|---|---|---|
+| Production origin | `src/components/PageSeo.jsx` and `public/robots.txt` declare `https://gardenova.ai` | Confirm the production canonical origin |
+| Audience and geography | `public/llms.txt` lists several audiences; `src/components/BlogPreview.jsx` includes an India-specific teaser | Confirm priority segments, countries, and language variants |
+| Competitors | None supplied or researched | Supply competitor domains, or explicitly confirm no competitor research is needed |
+| Claim permissions | Marketing copy and JSON-LD contain product, availability, and pricing statements | Confirm supported capabilities and substantiation for promotional claims before expanding or changing them |
+
+Retain this marker until these decisions are recorded. Source-first work may continue
+under the unattended workflow exception. See
+[the discovery report](work/discovery/website-setup-agent-gardenova-2026-12-28.md).
